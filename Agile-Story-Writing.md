@@ -14,7 +14,7 @@ I as a portal administrator would like to invite new staff to the company portal
 so that I can save time
 ```
 
-This is an anti-pattern. Such stories are dull. The authors often resort to a generic user and benefit. Worst of all when displayed on an electronic board may be truncated. I've seen Jira boards with 300 stories titled "I as a user would like...". They only had the story number to differentiate them.
+This is an anti-pattern. Such stories are dull and uninspiring. The authors often resort to a generic user and benefit. Worst of all when displayed on an electronic board may be truncated. I've seen Jira boards with 300 stories titled "I as a user would like...". They only had the story number to differentiate them.
 
 A better alternative to the "I as a user" anti-pattern is to use [personas]. A good persona helps us identify with a type of user, and if well written will tell us what behaviour we should aim to change.
 

@@ -7,7 +7,7 @@ The story title should be punchy and meaningful. Where possible it should be wri
 Automatically invite new staff to the company portal
 ```
 
-It's fashionable for stories to use the following pattern...
+It's fashionable for stories to use the following formula...
 
 ```
 I as a portal administrator would like to invite new staff to the company portal automatically 

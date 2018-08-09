@@ -26,11 +26,11 @@ Peter: Automatically invite new staff to the company portal
 The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content
 
 ```
-So that:
+Benefits:
 
-    (a) Staff no longer need to submit an access request 
-    (b) Staff can access portal without delay
-    (c) I can spend my time on more important things
+* Staff no longer need to submit an access request 
+* Staff can access portal without delay
+* Portal administrators can spend their time on more important things
 ```
 
 The story content may include background that will contribute towards the context.
@@ -38,13 +38,16 @@ The story content may include background that will contribute towards the contex
 ### Acceptance Criteria
 Acceptance criteria should ideally reflect requirements, not a solution, e.g.
 
+```
 - [ ] New staff are automatically invited to the portal
 - [ ] Staff are not invited the portal if
     - [ ] they have a pending invitation
     - [ ] they previously accepted an invitation
     - [ ] they previously rejected an invitation
     - [ ] they were previously removed from the portal by an administrator
+```
 
+### Compromises
 I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a complete or partial solution may be necessary.
 
 

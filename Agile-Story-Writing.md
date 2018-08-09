@@ -45,8 +45,7 @@ Acceptance criteria should ideally reflect requirements, not a solution, e.g.
 - [ ] New staff are automatically invited to the portal
 - [ ] Staff are not invited the portal if
     - [ ] they have a pending invitation
-    - [ ] they previously accepted an invitation
-    - [ ] they previously rejected an invitation
+    - [ ] they are currently a member of the school's portal
     - [ ] they were previously removed from the portal by an administrator
 ```
 

@@ -50,8 +50,8 @@ Acceptance criteria should ideally reflect requirements, not a solution, e.g.
     - [ ] they were previously removed from the portal by an administrator
 ```
 
-### Compromises
-I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a complete or partial solution may be necessary.
+### Guidance
+I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a implementation guidance may be necessary.
 
 
 

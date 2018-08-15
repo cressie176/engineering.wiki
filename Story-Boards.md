@@ -40,8 +40,11 @@ It can be valuable to get a heads up on work that is imminent. It may also be va
 ### Ready
 Valuable to indicate work that has been planned, is free from dependencies and highest priority.
 
+### Blocked
+Blocked stories should be addressed quickly. Moving them to their own queue can help highlight that they are blocked, but could equally be managed by moving them out of in play and applying a label or some other clearly visible decoration.
+
 ### In Play / In Progress
-Shows work currently undertaken by the team. I sometimes include issues to track work being performed by external teams that is a dependency of this team.
+Shows work currently undertaken by the team. I sometimes include stories to track work being performed by external teams that is a dependency of this team.
 
 ### QA
 Some agile teams have dedicated QA members, in which case they should have their own column.

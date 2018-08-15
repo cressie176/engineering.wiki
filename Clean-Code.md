@@ -10,8 +10,8 @@ Be suspicious of class names ending in "er" and "or". A `ResilientConnectionPool
 ### File Names
 When not mandated by the language, consistency is still a good thing. In languages like JavaScript where files can be required or imported, and assigned to variables it's clearer to keep the variable name and filename as consistent as possible. Repeating directory names within the filename (a.k.a stuttering), is an anti-pattern in languages which can be navigated via an IDE (e.g. Java), but may be the lesser of two evils where navigation is commonly filename based (e.g. JavaScript)
 
-### Microservice Names
-Microservices have increased the number of applications we are likely to work on from a handful to a few hundred. Adopting a hierarchical naming strategy (e.g. service-namespace-name) helps reduce conflicts, identifies service responsibilities and likely maintainers. The downside of a hierarchical naming strategy is that project names become tedious and long. Abbreviating risks compromising coherence. There's no right answer. Find a balance and be consistent with it.
+### Service Names
+Adopting a hierarchical naming strategy (e.g. service-namespace-name) helps reduce conflicts, identifies service responsibilities and likely maintainers. The downside of a hierarchical naming strategy is that project names become tedious and long. Abbreviating risks compromising coherence. There's no right answer. Find a balance and be consistent with it.
 
 ## Comments
 Comments are usually meaningless to the person who didn't write them. Comments are usually meaningless to the person who did write them a few months later. Comments grow stale. Therefore...

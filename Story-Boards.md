@@ -6,7 +6,7 @@ Use a good quality [magnetic whiteboard](https://www.magiboards.com/prod/wall-fi
 If the team is distributed then a variety of online boards are available, but be careful to keep things simple. Tools like Jira should be avoided as they are overloaded with features that make them clumsy.
 
 Traditional boards use columns to represent queues. Stories should be ordered by priority and generally progress from left to right.
-```
+
 | Ready | In Play | Demo  | Done  | 
 |-------|---------|-------|-------|
 |       |         |       | Story |
@@ -15,7 +15,6 @@ Traditional boards use columns to represent queues. Stories should be ordered by
 |       | Story   |       |       |
 |       | Story   |       |       |
 | Story |         |       |       |
-```
 
 The choice of queues varies depending on the needs of the project, but avoid boards with two masters. A planning board, and a progress board should be two different things. Some queues to consider...
 

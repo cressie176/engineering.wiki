@@ -34,6 +34,9 @@ Low priority queues should be avoided. They are a dumping ground for issues that
 ### Tech Debt
 Tech debt queues should be avoided. When a developer creates a tech debt issue, what they are invariably saying is I don't like this code, but I have more important things to do now, and in the immediate future to fix it. I don't want to forget, so I'll create an issue and fix it later. The problem is that the process  of creating the issue, generates the relief, and the tech debt no longer seems urgent. Instead absorb refactoring into the issue you are working. If you believe a redesign rather than a refactor is required, spend some time to consider what the new system might look like, call a timeout and make the suggestion. Plan the rework as you do with features.
 
+### Epics
+When using a tool like Zenhub it can be useful to group stories into epics. This leads to epics polluting one of the other columns so creating their own dedicated queue can make sense.
+
 ### Imminent
 It can be valuable to get a heads up on work that is imminent. It may also be valuable to separate out work which is planned, but cannot be started until an in play, ready or imminent dependency has been resolved.
 

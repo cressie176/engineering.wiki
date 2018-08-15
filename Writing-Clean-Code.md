@@ -25,3 +25,31 @@ Comments are usually meaningless to the person who didn't write them. Comments a
 * Write comments which explain complicated code that can't be simplified (e.g. because of a bug in a 3rd party library)
 * Write comments that [make people smile](https://stackoverflow.com/questions/184618/what-is-the-best-comment-in-source-code-you-have-ever-encountered) (but only occasionally).
 
+## Functions
+Functions should be short - REALLY short. On average no more than a few lines. It's quite possible to write large applications with an average function body of under 4 lines. Functions should also operate at a single level of abstraction, e.g.
+
+Instead of...
+```js
+async function invite(user, organisation) {
+  if (user.preferences.contact ==== 'email') {
+    await emailService.sendInvitation(user, organisation)
+  } else if (user.preferences.contact === 'sms') {
+    await smsService.sendInvitation(user, organisation)
+  } else {
+    throw new Error('No preferred contact method');
+  }
+}
+```
+Consider...
+```
+async function getNotificationService(contact) {
+  if (contact === 'email') return emailService;
+  if (contact === 'sms') return smsService;
+  throw new Error('No preferred contact method');
+}
+
+async function invite(user, organisation) {
+  const notificationService = getNotificationService(user.preferences.contact);
+  await notificationService.sendInvitation(user, organisation);
+}
+```

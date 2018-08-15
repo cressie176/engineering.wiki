@@ -44,6 +44,9 @@ Valuable to indicate work that has been planned, is free from dependencies and h
 ### In Play / In Progress
 Shows work currently undertaken by the team. I sometimes include issues to track work being performed by external teams that is a dependency of this team.
 
+### QA
+Some agile teams have dedicated QA members, in which case they should have their own column.
+
 ### Bugs / Support
 Bugs and support work should be prioritised above feature development. If they are not handled quickly, it is likely the originator will chase, creating additional work and possibly duplicate issues. Using a separate column is a powerful indicator of system quality. A high number of bugs / support issues can indicate more effort needs to be spent on code quality, testing, ux, self-support and admin support tooling.
 

@@ -1,4 +1,4 @@
-A good story is an invitation to a conversation, not a replacement for one. Stories should be short. It is rare for a 2 day story to take 4, but it is not uncommon for a 5 day story to take 10. They should deliver business value. 
+A good story is an invitation to a conversation, not a replacement for one. Stories should be short. It is rare for a 2 day story to take 4, but it is not uncommon for a 5 day story to take 10. They should deliver business value. Ideally a story should be free from dependencies, although is may be difficult to achieve. 
 
 ### TL;DR
 https://github.com/cressie176/engineering/issues/1
@@ -25,8 +25,20 @@ A preferable alternative to the "I as a user" anti-pattern are [personas]. A goo
 Peter: Automatically invite new staff to the company portal
 ```
 
+### Acceptance Criteria
+Acceptance criteria should reflect business requirements, not a solution, e.g.
+
+```
+- [ ] New staff are automatically invited to the portal
+- [ ] Staff are not invited the portal if
+    - [ ] they have a pending invitation
+    - [ ] they are currently a member of the school's portal
+    - [ ] they were previously removed from the portal by an administrator
+```
+When using tools like GitHub to track work, the acceptance criteria should be prominent in issue (e.g. entered at the very top of the issue), to avoid wasting time during stand-ups. 
+
 ### Story Context
-The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content
+The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content.
 
 ```
 Benefits:
@@ -37,17 +49,6 @@ Benefits:
 ```
 
 The story content may include background that will contribute towards the context.
-
-### Acceptance Criteria
-Acceptance criteria should ideally reflect requirements, not a solution, e.g.
-
-```
-- [ ] New staff are automatically invited to the portal
-- [ ] Staff are not invited the portal if
-    - [ ] they have a pending invitation
-    - [ ] they are currently a member of the school's portal
-    - [ ] they were previously removed from the portal by an administrator
-```
 
 ### Guidance
 I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a implementation guidance may be necessary.

@@ -1,7 +1,14 @@
 A good story is an invitation to a conversation, not a replacement for one. Stories should be short. It is rare for a 2 day story to take 4, but it is not uncommon for a 5 day story to take 10. They should deliver business value. Ideally a story should be free from dependencies, although is may be difficult to achieve. 
 
-### TL;DR
-https://github.com/cressie176/engineering/issues/1
+A story can be broken down into the following sections, in order of importance...
+
+1. Title
+1. Acceptance Criteria
+1. Benefits
+1. Background
+1. Guidance
+
+See [here](https://github.com/cressie176/engineering/issues/1) for an example
 
 ### Story Title
 The story title should be punchy and meaningful. Where possible it should be written with a non technical audience in mind, e.g.

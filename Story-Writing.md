@@ -8,7 +8,7 @@ A story can be broken down into the following sections, in order of importance..
 1. Background
 1. Guidance
 
-See [here](https://github.com/cressie176/engineering/issues/1) for an example
+See [here](https://github.com/cressie176/engineering/issues/1) for an example.
 
 ### Story Title
 The story title should be punchy and meaningful. Where possible it should be written with a non technical audience in mind, e.g.

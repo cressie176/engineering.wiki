@@ -7,3 +7,7 @@ The solution is to plan work in the appropriate detail for a six month timeframe
 * Create epics four to twelve weeks in advance
 * Write stories between one and four weeks in advance
 * Review and update stories shortly before starting them
+
+The above can be visualised as a funnel of focus over time, in what is known as the cone of uncertainty...
+
+![Cone of Uncertainty](https://github.com/cressie176/engineering/blob/master/images/cone-of-uncertainty.png)

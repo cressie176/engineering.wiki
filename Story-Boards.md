@@ -6,7 +6,6 @@ If the team is distributed then a variety of online boards are available, but be
 
 Traditional boards use columns to represent queues. Stories should be ordered by priority and generally progress from left to right.
 
-#### 
 | New  | In Prep | Ready | In Play | Bugs | Demo  | Done  | 
 |------|---------|-------|---------|------|-------|-------|
 | Bug  | Story   |       |         | Bug  |       | Story |
@@ -18,6 +17,7 @@ Traditional boards use columns to represent queues. Stories should be ordered by
 
 The choice of queues varies depending on the needs of the project, but avoid boards with two masters. A planning board, and a progress board should be two different things. Some queues to consider...
 
+## Columns
 ### New
 Valuable if your team deals with ad-hoc support requests raised by other teams. Stories in this queue should be triaged and moved into another queue as quickly as possible to
 

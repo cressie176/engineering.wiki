@@ -25,7 +25,7 @@ Valuable if your team deals with ad-hoc support requests raised by other teams. 
 1. Minimise delays caused by mis-routing to the wrong team
 1. Keep the 'New' column empty so issues are more easily noticed
 
-### Wait / Not Ready
+### Wait / Hold
 Be suspicious of wait queues. Work that is not ready to be started should usually not be tracked on the same board as work that is ready to start. There is always more work not ready than ready, so you will end up diluting the main purpose of the board. Most of the team will not care about such work, unless it is imminent.
 
 ### Low Priority

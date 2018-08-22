@@ -37,4 +37,4 @@ Steve: No
 Chair: The Ayes have it
 ```
 
-If there is a significant dispute, it can help resolve conflict by picking one of the options on the table and agreeing to trial it for a period of time. At the end of the period, the team should review, and there is still a dispute, try one of the other options. It's important to realise that the team norms do not have to be perfect first time around, and should evolve over time.
+If there is a significant dispute, it can help resolve conflict by trialling one of the options for a period of time. At the end of the period, the team should review, and there is still a dispute, trial an alternative. The team norms do not have to be perfect first time around, and should evolve over time.

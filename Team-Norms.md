@@ -17,7 +17,7 @@ Norms are also best when they are "punchy", e.g.
 * Don't step over poo
 * Come prepared and on-time
 
-Like retrospectives, it is better to have an neutral facilitator chair the meeting. To do otherwise encourages the facilitator having too influential a voice, or being conscious of this, self-censoring.
+Like retrospectives, it is better to have an neutral facilitator chair the meeting. To do otherwise encourages the facilitator having too influential a voice, or being conscious of this and self-censoring.
 
 ### Preparation for the meeting
 Prior to holding a team norms meeting, the purpose of the meeting should be explained, and participants given time to prepare suggested norms. Expectations should be set that not all norms will be agreed by the group, and to avoid [bikeshedding](https://en.wiktionary.org/wiki/bikeshedding) a time limit should be set to discussing individual items.

@@ -20,7 +20,10 @@ Norms are also best when they are "punchy", e.g.
 Like retrospectives, it is better to have an neutral facilitator chair the meeting. To do otherwise encourages the facilitator having to influential a voice, or being conscious of this, refraining from saying things that are valuable.
 
 ### Preparation for the meeting
-Prior to holding a team norms meeting, the purpose of the meeting should be explained, and participants given time to prepare suggested norms. Expectations should be set that not all norms will be agreed by the group, and to avoid [bikeshedding](https://en.wiktionary.org/wiki/bikeshedding) a time limit should be set to discussing individual items. It can also be useful to suggest consensus mechanisms, e.g.
+Prior to holding a team norms meeting, the purpose of the meeting should be explained, and participants given time to prepare suggested norms. Expectations should be set that not all norms will be agreed by the group, and to avoid [bikeshedding](https://en.wiktionary.org/wiki/bikeshedding) a time limit should be set to discussing individual items.
+
+### Reaching consensus
+It can also be useful to suggest consensus mechanisms, e.g.
 
 ```
 Steve: I propose the "....." norm

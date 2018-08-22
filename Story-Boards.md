@@ -7,14 +7,15 @@ If the team is distributed then a variety of online boards are available, but be
 
 Traditional boards use columns to represent queues. Stories should be ordered by priority and generally progress from left to right.
 
-| New | Ready | In Play | Bugs | Demo  | Done  | 
-|-----|-------|---------|------|-------|-------|
-|     |       |         |      |       | Story |
-|     |       |         |      |       | Story |
-|     |       |         |      | Story |       |
-|     |       | Story   |      |       |       |
-|     |       | Story   |      |       |       |
-|     | Story |         |      |       |       |
+#### 
+| New  | In Prep | Ready | In Play | Bugs | Demo  | Done  | 
+|------|---------|-------|---------|------|-------|-------|
+| Bug  | Story   |       |         | Bug  |       | Story |
+|      | Story   |       |         |      |       | Story |
+|      | Story   |       |         |      | Story |       |
+|      |         |       | Story   |      |       |       |
+|      |         |       | Story   |      |       |       |
+|      |         | Story |         |      |       |       |
 
 The choice of queues varies depending on the needs of the project, but avoid boards with two masters. A planning board, and a progress board should be two different things. Some queues to consider...
 
@@ -37,7 +38,7 @@ Tech debt queues should be avoided. When a developer creates a tech debt issue, 
 ### Epics
 When using a tool like Zenhub it can be useful to group stories into epics. This leads to epics polluting one of the other columns so creating their own dedicated queue can make sense.
 
-### Imminent
+### In Preparation / Imminent
 It can be valuable to get a heads up on work that is imminent. It may also be valuable to separate out work which is planned, but cannot be started until an in play, ready or imminent dependency has been resolved.
 
 ### Ready

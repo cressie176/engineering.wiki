@@ -1,6 +1,6 @@
 New teams often go through the phases of "forming", "storming" and "norming" before hopefully reaching "performing". One of the problems that can come up, is that individual team members have private expectations of how they expect software should be developed, and how others should behave. When people fail to live up those expectations, tension, conflict and worst of all contempt can arise.
 
-We can avoid this by making those expectations public, and reaching agreement on them in a "Team Norms" or "Ways Of Working" meeting. Common "norms" could state
+We can avoid this by making those expectations public, and reaching agreement on them in a "Team Norms" or "Ways Of Working" meeting. It is common for norms might state:
 
 * How "done" is defined
 * Quality assurance measures (e.g. automated testing, refactoring, pairing)

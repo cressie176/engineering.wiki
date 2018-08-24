@@ -15,7 +15,7 @@ Norms are also best when they are "punchy", e.g.
 
 * We don't track bugs, we fix 'em
 * Don't step over poo
-* Come prepared and on-time
+* Come prepared, come on-time
 
 Like retrospectives, it is better to have an neutral facilitator chair the meeting. To do otherwise encourages the facilitator having too influential a voice, or being conscious of this and self-censoring.
 

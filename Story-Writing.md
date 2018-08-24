@@ -1,4 +1,6 @@
-A good story is an invitation to a conversation, not a replacement for one. Stories should be short. It is rare for a 2 day story to take 4, but it is not uncommon for a 5 day story to take 10. They should deliver business value. Ideally a story should be free from dependencies, although is may be difficult to achieve. 
+Much like when developing software, it is harder to write simple, concise and coherent stories than sloppy ones. Take the same level of care when crafting a story, as you would like the developer to use when they are working on it.
+
+A good story is an invitation to a conversation, not a replacement for one. Stories should be small. It is rare for a 2 day story to take 4, but it is not uncommon for a 5 day story to take 10. They should deliver business value. Ideally a story should be free from dependencies, although is may be difficult to achieve.
 
 A story can be broken down into the following sections, in order of importance...
 

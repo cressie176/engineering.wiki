@@ -121,7 +121,8 @@ It should probably be noted that this is still an active area of discussion, wit
 ### The Dodo
 A unit test which tests behavior no longer required in the application. Both the behaviour and the test should probably be deleted.
 
-### Love Birds – A test case which is so closely coupled with a particular class under test that it distracts from the need to test important interaction between classes. Commonly found in a test package structure created for Homing Pigeons where there is no obvious place to put tests for class interaction.
+### Love Birds
+A test case which is so closely coupled with a particular class under test that it distracts from the need to test important interaction between classes. Commonly found in a test package structure created for Homing Pigeons where there is no obvious place to put tests for class interaction.
 
 ### Old Predictable
 A test case that tests multithreaded conditions with the same thread ordering every time, or random data with the same random sample data (or seed) every time.

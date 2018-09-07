@@ -3,6 +3,7 @@ Work in progress
 ## Define the vision
 
 ## Believe
+1. https://www.ted.com/talks/benjamin_zander_on_music_and_passion
 
 ## Motivate
 ### Autonomy

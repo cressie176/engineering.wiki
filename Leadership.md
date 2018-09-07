@@ -2,6 +2,8 @@ Work in progress
 
 ## Define the vision
 
+## Believe
+
 ## Motivate
 ### Autonomy
 Needs to appropriate for the level of capability, e.g.

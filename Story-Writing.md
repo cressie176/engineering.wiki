@@ -36,6 +36,14 @@ Peter: Automatically invite new staff to the company portal
 ### Benefits
 The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content.
 
+```
+Benefits:
+
+* Staff no longer need to submit an access request 
+* Staff can access portal without delay
+* Portal administrators can spend their time on more important things
+```
+
 ### Acceptance Criteria
 Acceptance criteria should reflect business requirements, not a solution, e.g.
 
@@ -47,16 +55,6 @@ Acceptance criteria should reflect business requirements, not a solution, e.g.
     - [ ] they were previously removed from the portal by an administrator
 ```
 When using tools like GitHub to track work, the acceptance criteria should be prominent in issue (e.g. entered at the very top of the issue), to avoid wasting time during stand-ups. 
-
-```
-Benefits:
-
-* Staff no longer need to submit an access request 
-* Staff can access portal without delay
-* Portal administrators can spend their time on more important things
-```
-
-The story content may include background that will contribute towards the context.
 
 ### Guidance
 I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a implementation guidance may be necessary.

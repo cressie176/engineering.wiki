@@ -7,7 +7,6 @@ A story can be broken down into the following sections, in order of importance..
 1. Title
 1. Acceptance Criteria
 1. Benefits
-1. Background
 1. Guidance
 
 See [here](https://github.com/cressie176/engineering/issues/1) for an example.
@@ -46,7 +45,7 @@ Acceptance criteria should reflect business requirements, not a solution, e.g.
 ```
 When using tools like GitHub to track work, the acceptance criteria should be prominent in issue (e.g. entered at the very top of the issue), to avoid wasting time during stand-ups. 
 
-### Story Context
+### Benefits
 The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content.
 
 ```

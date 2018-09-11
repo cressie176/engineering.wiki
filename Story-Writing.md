@@ -5,8 +5,8 @@ A good story is an invitation to a conversation, not a replacement for one. Stor
 A story can be broken down into the following sections, in order of importance...
 
 1. Title
-1. Acceptance Criteria
 1. Benefits
+1. Acceptance Criteria
 1. Guidance
 
 See [here](https://github.com/cressie176/engineering/issues/1) for an example.
@@ -33,6 +33,9 @@ A preferable alternative to the "I as a user" anti-pattern are [personas]. A goo
 Peter: Automatically invite new staff to the company portal
 ```
 
+### Benefits
+The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content.
+
 ### Acceptance Criteria
 Acceptance criteria should reflect business requirements, not a solution, e.g.
 
@@ -44,9 +47,6 @@ Acceptance criteria should reflect business requirements, not a solution, e.g.
     - [ ] they were previously removed from the portal by an administrator
 ```
 When using tools like GitHub to track work, the acceptance criteria should be prominent in issue (e.g. entered at the very top of the issue), to avoid wasting time during stand-ups. 
-
-### Benefits
-The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content.
 
 ```
 Benefits:

@@ -1,9 +1,7 @@
 Work in progress
 
 The reason why management has such a bad name, is because when it's done well, it's invisible, but when it's done 
-badly it's obvious.
-
-A managers job is to use their skill and experience to foster a system that achieves the vision.
+badly it's obvious. A manager's job is to use their skill and experience to foster a system that achieves the desired vision.
 
 ## Skills
 
@@ -30,6 +28,5 @@ If team members are operating autonomously, but within their level of capability
 ### Influence
 
 ### Process
-Not very important, but useful to be aware of
 Agile
 Lean

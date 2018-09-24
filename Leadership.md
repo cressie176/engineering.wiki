@@ -18,7 +18,7 @@ Needs to appropriate for the level of capability, e.g.
 1. Shadows what someone else does
 
 ### Mastery
-Learning stuff
+Why do people practice playing musical instruments? Pay for coaching in their favourite sports? Attend courses for their hobbies? Because they want mastery. It's the with work. To be fully motivated people need to feel like they are learning and improving.
 
 ### Purpose
 May be there already, but can be enhanced through engagement. The alternative to engagement is compliance. Compliance is only temporary.

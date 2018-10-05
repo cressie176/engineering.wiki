@@ -59,7 +59,7 @@ So what has this to do with software? It turns out many of the concepts from Lea
 1. Test the software
 1. Release the software
 
-How much of this is wasteful, necessary or valuable? What waste has been missed? What about
+How much of this is wasteful, necessary or valuable? What waste has been missed? When you document a system without actually studying it, you typically document how it **should** work, not how it **actually** works. What about
 
 * Writing stories that were discarded
 * Managing stories in the backlog

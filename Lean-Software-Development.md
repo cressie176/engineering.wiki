@@ -20,9 +20,8 @@ Compare this to an on demand approach approach...
 
 The pipeline will start with a customer order. This exerts "pull" on the production system. Just like a traditional assembly line the production and consumption rates of each step in the assembly line must be tuned, but the difference with a lean approach is that when demand exceeds capacity, you can temporarily stop the upstreams without having to manage huge amounts of inventory, because only a limited number of parts were ordered.
 
-### Eradicating Waste
-
-A key aspect of on demand or just in time (JIT) production systems is that they must be quick. Customers are likely to take their business elsewhere if the order times are too long. It is therefore critical to optimise the production system, and remove waste. One approach to do this is map the process and categorise each step as
+### Value and Waste
+A key aspect of on demand or just in time (JIT) production systems is that they must be quick. Customers are likely to take their business elsewhere if the order times are too long. It is therefore critical to optimise the production system to deliver value and remove waste. One approach to do this is map the process and categorise each step as
 
 * Non Value Adding
 * Necessary but Non Value Adding 
@@ -41,10 +40,17 @@ Unnecessary motion: ergonomic waste that requires employees to use excess energy
 * Correction of mistakes: any cost associated with defects or the resources required to correct them.
 
 ### Variation
-
 With the waste removed, work should ideally flow through the production system at a constant rate. In practice there will always be come variation. Variation can be categorised as common cause or special cause. Common causes (e.g. fewer cars are sold in the weeks leading up to a licence plate change), do not indicate a problem with the production system special cause. Special cause variation may indicate a problem, but isolating it can be difficult. Approaches are discussed in [Understanding Variation - The Key To Managing Chaos](https://www.amazon.co.uk/Understanding-Variation-Key-Managing-Chaos/dp/0945320531)
 
 Any variation will result in either over production or under production of parts of the production system. Therefore some inventory is avoidable, and even necessary to avoid starvation. You can think of this like buffers, or queues. Queue length should be monitored carefully. Too little or too much work in a queue indicates that the production rates of part of the system has changed.
+
+### Learning
+Yet another important part of a lean process is learning. This may be called "inspect and adapt" or "Plan Do Check Act" or better still "Plan Do Study Act". Loosely speaking this means
+
+1. Plan a change
+1. Implement the change
+1. Study the impact of the change
+1. 
 
 ### Lean Software
 So what has this to do with software? It turns out many of the concepts from Lean Manufacturing can be transferred. Think about a agile development practice. Typically we would
@@ -76,7 +82,6 @@ Notice how one for of waste ends up creating another. A bug will generate a supp
 
 Create a software development process that as a log defect rate. When bugs do occur, make them visible and fix them urgently.
 
-### Lean Startups
 
 
 

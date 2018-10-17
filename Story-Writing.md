@@ -57,7 +57,7 @@ Acceptance criteria should reflect business requirements, not a solution, e.g.
 When using tools like GitHub to track work, the acceptance criteria should be prominent in issue (e.g. entered at the very top of the issue), to avoid wasting time during stand-ups. 
 
 ### Guidance
-I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a implementation guidance may be necessary.
+Ideally we wouldn't need a Guidance section. I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a implementation guidance may be necessary.
 
 
 

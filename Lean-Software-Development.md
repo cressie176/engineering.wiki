@@ -50,7 +50,7 @@ Yet another important part of a lean process is learning. This may be called "in
 1. Plan a change
 1. Implement the change
 1. Study the impact of the change
-1. 
+1. Act on what you've learned (possibly by planning another change)
 
 ### Lean Software
 So what has this to do with software? It turns out many of the concepts from Lean Manufacturing can be transferred. Think about a agile development practice. Typically we would

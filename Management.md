@@ -14,6 +14,12 @@ Ask
 - How can I mitigate the risks?
 - What will I do if they happen anyway?
 
+### Forecasting
+
+### Planning
+
+### Organising
+
 ### Communication
 
 ### Decisiveness

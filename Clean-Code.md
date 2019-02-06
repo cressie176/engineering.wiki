@@ -53,3 +53,10 @@ async function invite(user, organisation) {
   await notificationService.sendInvitation(user, organisation);
 }
 ```
+
+## When is code done?
+When it...
+* Works
+* Communicates
+* Has no duplication
+* Has no unnecessary bits

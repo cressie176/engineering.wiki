@@ -23,6 +23,8 @@ Why do people practice playing musical instruments? Pay for coaching in their fa
 ### Purpose
 May be there already, but can be enhanced through engagement. The alternative to engagement is compliance. Compliance is only temporary.
 
+## Too Much Autonomy
+Add notes about the responsibility ladder
 
 ### Reading
 1. The surprising truth about what motivates us [youtube](https://www.youtube.com/watch?v=u6XAPnuFjJc&t=32s)

@@ -49,7 +49,9 @@ But there's more to the technique than just the above...
 ### Assertion Libraries
 The key criteria when choosing an assertion library, is to maximise the signal to noise ratio - the less boilerplate the better. I consider the trend.of.fluid.assertion.apis to be an anti-pattern.
 ```
-assert.equal(name, 'Steve');
+const { equal } = assert;
+
+equal(name, 'Steve');
 ```
 Carries a higher signal to noise ratio
 ```

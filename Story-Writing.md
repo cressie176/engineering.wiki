@@ -7,7 +7,8 @@ A story can be broken down into the following sections, in order of importance..
 1. Title
 1. Benefits
 1. Acceptance Criteria
-1. Guidance
+1. Background
+1. Things to consider
 
 See [here](https://github.com/cressie176/engineering/issues/1) for an example.
 
@@ -56,8 +57,8 @@ Acceptance criteria should reflect business requirements, not a solution, e.g.
 ```
 When using tools like GitHub to track work, the acceptance criteria should be prominent in issue (e.g. entered at the very top of the issue), to avoid wasting time during stand-ups. 
 
-### Guidance
-Ideally we wouldn't need a Guidance section. I say **ideally**, because some members of a mixed ability team may need help designing a solution. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always available. Therefore including a implementation guidance may be necessary.
+### Things to consider
+Often the story author will be aware of likely pitfalls or potential solutions. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always on-hand. Therefore including some guidance may be necessary, however this should not be a series of instructions. Sustainable teams must think for themselves, and key information may be missing at time of story writing.
 
 
 

@@ -9,7 +9,7 @@ But there's more to the technique than just the above...
 
 1. Start by writing an assertion
     ```js
-    it('should retrieve customer by email',async  () => {
+    it('should retrieve customer by email', async () => {
       assert.equal(name, "Steve");
     })
     ```
@@ -23,7 +23,7 @@ But there's more to the technique than just the above...
     })
     ```
     ```js
-    it('should retrieve customer by email',async  () => {
+    it('should retrieve customer by email', async () => {
       const customer = await store.findByEmail('steve@example.com');
       const name = customer.name;
       assert.equal(name, "Steve");

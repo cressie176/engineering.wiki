@@ -35,7 +35,7 @@ Peter: Automatically invite new staff to the company portal
 ```
 
 ### Benefits
-The "so that" part of the "I as a user" anti-pattern is valuable.  It provides context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content.
+The "so that" part of the "I as a user" anti-pattern is valuable. People buy benefits not products/services - if we can't articulate the benefit of a story, why would we implement it? The benefits also provide context. Without context the developers are less likely to spot incorrect assumptions or inconsistencies. Attempting to squeeze the benefits of a story into a single sentence is often unrealistic. Instead record it in the story content.
 
 ```
 Benefits:

@@ -15,7 +15,7 @@ Traditional boards use columns to represent queues. Stories should be ordered by
 |      |         |       | Story   |      |       |       |
 |      |         | Story |         |      |       |       |
 
-The choice of queues varies depending on the needs of the project, but avoid boards with two masters. A planning board (for design and discovery), and a work-in-progress board should be two different things. Some queues to consider...
+The choice of queues varies depending on the needs of the project, but avoid boards with two masters. A planning board (for design and discovery), and a work-in-progress board (for implementation) should be two different things, with perhaps a little bit of overlap, when stories are in the late stages of refinement. Some queues to consider...
 
 ## Queues
 ### New

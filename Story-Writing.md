@@ -58,7 +58,7 @@ Acceptance criteria should reflect business requirements, not a solution, e.g.
 When using tools like GitHub to track work, the acceptance criteria should be prominent in the issue (e.g. entered at the very top of the issue), to avoid wasting time during stand-ups. 
 
 ### Things to consider
-Often the story author will be aware of likely pitfalls or potential solutions. A well functioning agile project would solve this through pairing, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always on-hand. Therefore including some guidance may be necessary, however this should not be a series of instructions. Sustainable teams must think for themselves, and key information may be missing at time of story writing.
+Often the story author will be aware of likely pitfalls or potential solutions. A well functioning agile project would solve this through discussion, pairing and pair rotation, but this is not always practical if the team is distributed and working across timezones. Regrettably the engineers with the experience to design a solution are not always on-hand. Therefore including some guidance may be necessary, however this should not be a series of instructions. Sustainable teams must think for themselves, and key information may be missing at time of story writing.
 
 
 

@@ -4,11 +4,11 @@
 1. [Define the qualification criteria](#define-the-qualification-criteria)
 1. [Define the selection criteria](#define-the-selection-criteria)
 1. [Weight the selection criteria](#weight-the-selection-criteria)
-1. List the candidate solutions
-1. List the excluded solutions (if any)
-1. Qualify the candidate solutions against the criteria
-1. Rate the candidate solutions against the selection criteria
-1. Rank the candidate solutions to determine the best
+1. [Outline the candidate solutions](#outline-the-candidate-solutions)
+1. [Outline the excluded solutions](#outline-the-excluded-solutions)
+1. [Qualify the candidate solutions](#qualify-the-candidate-solutions)
+1. [Rate the candidate solutions](#rate-the-candidate-solutions)
+1. [Apply the selection criteria weightings](apply-the-selection-criteria-weightings)
 
 ### State the problem
 
@@ -32,9 +32,9 @@ Qualify out solutions early by defining a set of qualification (yes/no) criteria
  - Must be compatible with Node.js and .Net
  - Must be configurable (including queues & topics) via Terraform
  - Must offer at-least-once message delivery
- - Must offer dead letter queues
+ - Must offer at-most-once message delivery
  - Must support broadcast to multiple consumers
- - Must support local testing and development
+ - Must support local testing and development through Docker
  - Must operate in AWS
  - Must integrate with Datadog
  - Must support secure messages while in transport
@@ -52,6 +52,7 @@ Define a set of criteria that will be used to compare the relative merits of eac
    - Message deduplication
    - Guaranteed ordering
    - Delayed delivery
+   - Dead Letter Queues
  - Cost
  - Performance
    - Message throughput   
@@ -101,13 +102,66 @@ Calculate the weighting by dividing the geometric means by the sum
 | Delayed delivery      |        2 |            1.1 |      3.93 |
 |                       |          |           27.6 |           |
 
-Repeat this exercise for each set of sub criteria, then repeat for the top level criteria.
+Repeat this exercise for each set of sub criteria, then repeat for the top level criteria. This should result in a matrix similar to the following
 
 |                      | Features | Cost | Performance | Support | Developer Experience | Product | Geometric Mean | Weighting |
 | -------------------- | -------: | ---: | ----------: | ------: | -------------------- | ------- | -------------- | --------- |
-| Features             |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0     | 1.2            | 4.30%     |
-| Cost                 |      0.5 |  1.0 |         2.0 |     0.5 | 0.3                  | 0.1     | 0.8            | 2.79%     |
-| Performance          |      0.3 |  0.5 |         1.0 |     0.3 | 0.1                  | 0.0     | 0.5            | 1.81%     |
-| Support              |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0     | 1.2            | 4.30%     |
-| Developer Experience |      2.0 |  4.0 |         8.0 |     2.0 | 1.0                  | 128.0   | 1.8            | 6.64%     |
+| Features             |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0     | 1.2            | 21.69%    |
+| Cost                 |      0.5 |  1.0 |         2.0 |     0.5 | 0.3                  | 0.1     | 0.8            | 14.06%    |
+| Performance          |      0.3 |  0.5 |         1.0 |     0.3 | 0.1                  | 0.0     | 0.5            | 9.12%     |
+| Support              |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0     | 1.2            | 21.69%    |
+| Developer Experience |      2.0 |  4.0 |         8.0 |     2.0 | 1.0                  | 128.0   | 1.8            | 33.45%    |
 |                      |          |      |             |         |                      |         | 5.4835         |           |
+
+### Outline the candidate solutions
+
+List each of the candidate solutions. For example
+
+1. [RabbitMQ](https://www.rabbitmq.com/)
+1. [Kafka](https://kafka.apache.org/)
+1. [SNS](https://aws.amazon.com/sns/) + [SQS](https://aws.amazon.com/sqs/)
+1. [EventBridge](https://aws.amazon.com/eventbridge/)
+
+When listing a custom solution you should also provide an overview.
+
+### Outline the excluded solutions
+
+If there are too many alternatives to evaluate and you will have a good reason to believe that some will be less attractive than others, then it makes sense to exclude them, but record which one were excluded and why.
+
+1. ActiveMQ - Heavily based on JMS
+1. IBM MQ - Expensive, no hosted service in AWS
+1. Redis - Limited functionality
+
+### Qualify the candidate solutions
+
+|             | Node.js | .Net | Terraform | at-least-once | at-most-once | Broadcast | Docker | AWS | Datadog | TLS |
+| ----------- | ------- | ---- | --------- | ------------- | ------------ | --------- | ------ | --- | ------- | --- |
+| RabbitMQ    | Y       | Y    | Y         | Y             | Y            | Y         | Y      | Y   | Y       | Y   |
+| Kafka       | Y       | Y    | Y         | Y             | N            | -         | -      | -   | -       | -   |
+| SNS+SQS     | Y       | Y    | Y         | Y             | Y            | Y         | Y      | Y   | Y       | Y   |
+| EventBridge | Y       | Y    | Y         | Y             | Y            | Y         | Y      | Y   | Y       | Y   |
+
+
+### Rate the candidate solutions
+
+Award each of the remaining candidates a score between 0 (bad) and 10 (good) for each the selection criteria. A candidate which over-achieves for one criteria should not reduce the score of another that also performs well. For example, both RabbitMQ and SNS+SQS may both receive a 10 for message throughput even though RabbitMQ is faster than SNS+SQS.
+
+### Features
+|             | Timed message expiry | Capped redelivery | Max message size | Message filtering | Message validation | Message deduplication | Guaranteed ordering | Delayed delivery |
+| ----------- | :------------------: | :---------------: | :--------------: | :---------------: | :----------------: | :-------------------: | :-----------------: | :--------------: |
+| RabbitMQ    |          7           |         5         |        10        |        10         |         0          |           0           |         10          |        10        |
+| SNS+SQS     |          5           |        10         |        3         |        10         |         0          |          10           |          5          |        5         |
+| EventBridge |          5           |        10         |        3         |        10         |         10         |          10           |          5          |        5         |
+
+### Costs
+
+|             | Cost |
+| ----------- | :--: |
+| RabbitMQ    |  7   |
+| SNS+SQS     |  8   |
+| EventBridge |  5   |
+
+### Apply the selection criteria weightings
+
+
+

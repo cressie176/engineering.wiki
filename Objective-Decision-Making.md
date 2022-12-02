@@ -70,19 +70,45 @@ Define a set of criteria that will be used to compare the relative merits of eac
 
 ### Weight the selection criteria
 
-Weight the importance of each acceptance criteria in relation to each other by created a matrix for each top level criteria. So if `Message filtering` was 20 times as important as `Timed message expiry` it would be weighted `2` but if it were only half as important it would be weighted `1/2`. For example
+Weight the importance of each acceptance criteria in relation to each other by created a matrix for each sub criteria. So if `Message filtering` was 20 times as important as `Timed message expiry` it would be weighted `2` but if it were only half as important it would be weighted `1/2`. For example
 
 #### Features 
 |                       | Timed message expiry | Capped redelivery | Max message size | Message filtering | Message validation | Message deduplication | Guaranteed ordering | Delayed delivery |
 | --------------------- | :------------------: | :---------------: | :--------------: | :---------------: | :----------------: | :-------------------: | :-----------------: | :--------------: |
-| Timed message expiry  |          1           |        1/5        |       1/5        |       1/20        |         10         |          10           |         100         |        2         |
-| Capped redelivery     |          5           |         1         |       5/3        |        1/4        |         50         |          50           |         500         |        10        |
-| Max message size      |          3           |        3/5        |        1         |       3/20        |         30         |          30           |         300         |        6         |
-| Message filtering     |          20          |         4         |       20/3       |         1         |        200         |          200          |        2000         |        40        |
-| Message validation    |         1/10         |       1/50        |       1/50       |       1/200       |         1          |           1           |        1/10         |       1/5        |
-| Message deduplication |         1/10         |       1/50        |       1/50       |       1/200       |         1          |           1           |        1/10         |       1/5        |
-| Guaranteed ordering   |        1/100         |       1/500       |      1/500       |      1/2000       |        1/10        |         1/10          |          1          |       1/50       |
-| Delayed delivery      |         1/2          |       1/10        |       1/10       |       1/40        |         5          |           5           |         50          |        1         |
+| Timed message expiry  |         1.0          |        0.3        |       0.5        |        0.2        |        10.0        |         10.0          |        100.0        |       2.0        |
+| Capped redelivery     |         4.0          |        1.0        |       2.0        |        0.8        |        40.0        |         40.0          |        400.0        |       8.0        |
+| Max message size      |         2.0          |        0.5        |       1.0        |        0.4        |        20.0        |         20.0          |        200.0        |       4.0        |
+| Message filtering     |         5.0          |        1.3        |       2.5        |        1.0        |        50.0        |         50.0          |        500.0        |       10.0       |
+| Message validation    |         0.1          |        0.0        |       0.1        |        0.0        |        1.0         |          1.0          |        10.0         |       0.2        |
+| Message deduplication |         0.1          |        0.0        |       0.1        |        0.0        |        1.0         |          1.0          |        10.0         |       0.2        |
+| Guaranteed ordering   |         0.0          |        0.0        |       0.0        |        0.0        |        0.1         |          0.1          |         1.0         |       0.0        |
+| Delayed delivery      |         0.5          |        0.1        |       0.3        |        0.1        |        5.0         |          5.0          |        50.0         |       1.0        |
 
-Next calculate the geometric mean for each criteria by multiplying the column values and calculating the N<sup>th</sup> root where N is the number of criteria. For example
+Next calculate the product for each criteria
+Then calculate the geometric mean for each criteria by taking the N<sup>th</sup> root of the product
+Sum the geometric means
+Calculate the weighting by dividing the geometric means by the sum
+
+|                       |  Product | Geometric Mean | Weighting |
+| --------------------- | -------: | -------------: | --------: |
+| Timed message expiry  |      500 |            2.2 |      7.87 |
+| Capped redelivery     | 32768000 |            8.7 |     31.47 |
+| Max message size      |   128000 |            4.3 |     15.74 |
+| Message filtering     |        0 |           10.9 |     39.34 |
+| Message validation    |        0 |            0.2 |      0.79 |
+| Message deduplication |        0 |            0.2 |      0.79 |
+| Guaranteed ordering   |        0 |              0 |      0.08 |
+| Delayed delivery      |        2 |            1.1 |      3.93 |
+|                       |          |           27.6 |           |
+
+Repeat this exercise for each set of sub criteria, then repeat for the top level criteria.
+
+|                      | Features | Cost | Performance | Support | Developer Experience |
+| -------------------- | -------: | ---: | ----------: | ------: | -------------------- | ----- | ------ | ----- |
+| Features             |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0   | 1.2    | 4.30% |
+| Cost                 |      0.5 |  1.0 |         2.0 |     0.5 | 0.3                  | 0.1   | 0.8    | 2.79% |
+| Performance          |      0.3 |  0.5 |         1.0 |     0.3 | 0.1                  | 0.0   | 0.5    | 1.81% |
+| Support              |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0   | 1.2    | 4.30% |
+| Developer Experience |      2.0 |  4.0 |         8.0 |     2.0 | 1.0                  | 128.0 | 1.8    | 6.64% |
+|                      |          |      |             |         |                      | Total | 5.4835 |       |
 

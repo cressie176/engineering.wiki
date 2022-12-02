@@ -84,3 +84,5 @@ Weight the importance of each acceptance criteria in relation to each other by c
 | Guaranteed ordering   |        1/100         |       1/500       |      1/500       |      1/2000       |        1/10        |         1/10          |          1          |       1/50       |
 | Delayed delivery      |         1/2          |       1/10        |       1/10       |       1/40        |         5          |           5           |         50          |        1         |
 
+Next calculate the geometric mean for each criteria by multiplying the column values and calculating the N<sup>th</sup> root where N is the number of criteria. For example
+

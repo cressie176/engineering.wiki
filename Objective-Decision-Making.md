@@ -8,7 +8,7 @@
 1. [Outline the excluded solutions](#outline-the-excluded-solutions)
 1. [Qualify the candidate solutions](#qualify-the-candidate-solutions)
 1. [Rate the candidate solutions](#rate-the-candidate-solutions)
-1. [Apply the selection criteria weightings](apply-the-selection-criteria-weightings)
+1. [Apply the selection criteria weightings](#apply-the-selection-criteria-weightings)
 
 ### State the problem
 
@@ -162,6 +162,5 @@ Award each of the remaining candidates a score between 0 (bad) and 10 (good) for
 | EventBridge |  5   |
 
 ### Apply the selection criteria weightings
-
 
 

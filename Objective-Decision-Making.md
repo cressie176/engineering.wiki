@@ -103,12 +103,11 @@ Calculate the weighting by dividing the geometric means by the sum
 
 Repeat this exercise for each set of sub criteria, then repeat for the top level criteria.
 
-|                      | Features | Cost | Performance | Support | Developer Experience |
-| -------------------- | -------: | ---: | ----------: | ------: | -------------------- | ----- | ------ | ----- |
-| Features             |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0   | 1.2    | 4.30% |
-| Cost                 |      0.5 |  1.0 |         2.0 |     0.5 | 0.3                  | 0.1   | 0.8    | 2.79% |
-| Performance          |      0.3 |  0.5 |         1.0 |     0.3 | 0.1                  | 0.0   | 0.5    | 1.81% |
-| Support              |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0   | 1.2    | 4.30% |
-| Developer Experience |      2.0 |  4.0 |         8.0 |     2.0 | 1.0                  | 128.0 | 1.8    | 6.64% |
-|                      |          |      |             |         |                      | Total | 5.4835 |       |
-
+|                      | Features | Cost | Performance | Support | Developer Experience | Product | Geometric Mean | Weighting |
+| -------------------- | -------: | ---: | ----------: | ------: | -------------------- | ------- | -------------- | --------- |
+| Features             |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0     | 1.2            | 4.30%     |
+| Cost                 |      0.5 |  1.0 |         2.0 |     0.5 | 0.3                  | 0.1     | 0.8            | 2.79%     |
+| Performance          |      0.3 |  0.5 |         1.0 |     0.3 | 0.1                  | 0.0     | 0.5            | 1.81%     |
+| Support              |      1.0 |  2.0 |         4.0 |     1.0 | 0.5                  | 4.0     | 1.2            | 4.30%     |
+| Developer Experience |      2.0 |  4.0 |         8.0 |     2.0 | 1.0                  | 128.0   | 1.8            | 6.64%     |
+|                      |          |      |             |         |                      |         | 5.4835         |           |

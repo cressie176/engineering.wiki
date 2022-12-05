@@ -147,13 +147,13 @@ If there are too many alternatives to evaluate and you will have a good reason t
 Award each of the remaining candidates a score between 0 (bad) and 10 (good) for each the selection criteria. A candidate which over-achieves for one criteria should not reduce the score of another that also performs well. For example, both RabbitMQ and SNS+SQS may both receive a 10 for message throughput even though RabbitMQ is faster than SNS+SQS.
 
 ### Features
-|             | Timed message expiry | Capped redelivery | Max message size | Message filtering | Message validation | Message deduplication | Guaranteed ordering | Delayed delivery |
-| ----------- | :------------------: | :---------------: | :--------------: | :---------------: | :----------------: | :-------------------: | :-----------------: | :--------------: |
-| RabbitMQ    |          7           |         5         |        10        |        10         |         0          |           0           |         10          |        10        |
-| SNS+SQS     |          5           |        10         |        3         |        10         |         0          |          10           |          5          |        5         |
-| EventBridge |          5           |        10         |        3         |        10         |         10         |          10           |          5          |        5         |
+|             | Timed message expiry | Capped redelivery | Max message size | Message filtering | Message validation | Message deduplication | Guaranteed ordering | Delayed delivery | Dead letter queues |
+| ----------- | :------------------: | :---------------: | :--------------: | :---------------: | :----------------: | :-------------------: | :-----------------: | :--------------: | :----------------: |
+| RabbitMQ    |          7           |         5         |        10        |        10         |         0          |           0           |         10          |        10        |         10         |
+| SNS+SQS     |          5           |        10         |        3         |        10         |         0          |          10           |          5          |        5         |         10         |
+| EventBridge |          5           |        10         |        3         |        10         |         10         |          10           |          5          |        5         |         10         |
 
-### Costs
+### Cost
 
 |             | Cost |
 | ----------- | :--: |

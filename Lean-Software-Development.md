@@ -40,7 +40,7 @@ Unnecessary motion: ergonomic waste that requires employees to use excess energy
 * Correction of mistakes: any cost associated with defects or the resources required to correct them.
 
 ### Variation
-With the waste removed, work should ideally flow through the production system at a constant rate. In practice there will always be come variation. Variation can be categorised as common cause or special cause. Common causes (e.g. fewer cars are sold in the weeks leading up to a licence plate change), do not indicate a problem with the production system special cause. Special cause variation may indicate a problem, but isolating it can be difficult. Approaches are discussed in [Understanding Variation - The Key To Managing Chaos](https://www.amazon.co.uk/Understanding-Variation-Key-Managing-Chaos/dp/0945320531)
+With the waste removed, work should ideally flow through the production system at a constant rate. In practice there will always be some variation. Variation can be categorised as common cause or special cause. Common causes (e.g. fewer cars are sold in the weeks leading up to a licence plate change), do not indicate a problem with the production system special cause. Special cause variation may indicate a problem, but isolating it can be difficult. Approaches are discussed in [Understanding Variation - The Key To Managing Chaos](https://www.amazon.co.uk/Understanding-Variation-Key-Managing-Chaos/dp/0945320531)
 
 Any variation will result in either over production or under production of parts of the production system. Therefore some inventory is avoidable, and even necessary to avoid starvation. You can think of this like buffers, or queues. Queue length should be monitored carefully. Too little or too much work in a queue indicates that the production rates of part of the system has changed.
 
@@ -53,7 +53,7 @@ Yet another important part of a lean process is learning. This may be called "in
 1. Act on what you've learned (possibly by planning another change)
 
 ### Lean Software
-So what has this to do with software? It turns out many of the concepts from Lean Manufacturing can be transferred. Think about a agile development practice. Typically we would
+So what has this to do with software? It turns out many of the concepts from Lean Manufacturing can be transferred. Think about an agile development practice. Typically we would
 
 1. Write epics
 1. Break down epics into stories
@@ -78,9 +78,9 @@ How much of this is wasteful, necessary or valuable? What waste has been missed?
 * Overly burdensome reporting
 * Seeking approval to release features
 
-Notice how one for of waste ends up creating another. A bug will generate a support ticket, which often is poorly specified, leading to waiting for clarification. The longer a bug goes before being fixed, the greater the likelihood of a duplicate bug being created. Allow too many bugs to accumulate and you will need to prioritise them, and report on them, and argue why you must limit product work in order to fix them, and explain why your application quality is so low. 
+Notice how one form of waste ends up creating another. A bug will generate a support ticket, which often is poorly specified, leading to waiting for clarification. The longer a bug goes before being fixed, the greater the likelihood of a duplicate bug being created. Allow too many bugs to accumulate and you will need to prioritise them, and report on them, and argue why you must limit product work in order to fix them, and explain why your application quality is so low. 
 
-Create a software development process that as a log defect rate. When bugs do occur, make them visible and fix them urgently.
+Create a software development process that as a low defect rate. When bugs do occur, make them visible and fix them urgently.
 
 
 

@@ -16,3 +16,4 @@ The Mode 1 alert is intended to generate caution alerts and time-critical warnin
       | 1909            | 150    |
       | 2050            | 300    |
       | 10100           | 1958   |
+```

@@ -41,7 +41,7 @@ async function invite(user, organisation) {
 }
 ```
 Consider...
-```
+```js
 async function getNotificationService(contact) {
   if (contact === 'email') return emailService;
   if (contact === 'sms') return smsService;

@@ -16,7 +16,7 @@ Like with many things in software development, it is easy to get enamoured with 
 * Take time to make build scripts/definitions short and extremely simple. 
 
 ## Continuous Deployment
-Continuous deployment is an extension to continuous integration. It encourages small, frequent releases over big bang releases. Small releases are less is likely to go wrong and whey do easier to diagnose / fix (roll forward) or less painful to roll back. Continuous deployment more risky than manually initiated deployments, and practices should be adopted in order to mitigate, for example
+Continuous deployment is an extension to continuous integration. It encourages small, frequent releases over big bang releases. Small releases are less is likely to go wrong and when they do, easier to diagnose / fix (roll forward) and less painful to roll back. Continuous deployment is more risky than manually initiated deployments, and practices should be adopted in order to mitigate, for example
 
 * Automated testing must be thorough
 * Alerting and monitoring must be effective

@@ -78,6 +78,5 @@ You can tell the status of a tech standard from the GitHub label
 |-------------|----------|
 | Proposed    | The standard has been proposed and is under consideration |
 | Adopted     | The proposed standard was adopted. Engineers are expected to adhere to it in future and may need to migrate existing code |
-| Rejected    | The proposed standard was rejected (this time), but may still contain useful information |
-| Free Rein   | We have made a conscious decision not to standardise. Feel free to do your own thing | 
+| Rejected    | We have made a conscious decision not to standardise |
 | Deprecated  | A previously adopted standard has been deprecated. It may be superseded by newer standard |

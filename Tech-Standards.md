@@ -1,8 +1,8 @@
 # Tech Standards
 
-### Why have tech standards?
-
 ![Standards](https://imgs.xkcd.com/comics/standards.png)
+
+### Why have tech standards?
 
 Autonomy is great - it's what enables squads and tribes to innovate. However, when squads work in isolation they can't benefit from each other's experience and lose a valuable opportunity to learn. Furthermore, our code will lack consistency, increasing the learning curve when services or engineers move between squads. Consistency also helps keep our CI/CD pipelines and use of shared infrastructure simple. We therefore need to find a balance between autonomy and consistency.
 
